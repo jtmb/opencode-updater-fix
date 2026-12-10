@@ -1,0 +1,41 @@
+{
+  "name": "opencode-updater-fix",
+  "version": "1.0.0",
+  "description": "Make OpenCode Desktop's update button work on Linux distros without dpkg/apt (Arch, Omarchy, Fedora, openSUSE, ...).",
+  "type": "module",
+  "license": "MIT",
+  "author": "jtmb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jtmb/opencode-updater-fix.git"
+  },
+  "homepage": "https://github.com/jtmb/opencode-updater-fix#readme",
+  "bugs": {
+    "url": "https://github.com/jtmb/opencode-updater-fix/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "updater",
+    "electron-updater",
+    "linux",
+    "arch",
+    "omarchy"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "scripts": {
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1"
+  },
+  "devDependencies": {
+    "solid-js": "^1.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
